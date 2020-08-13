@@ -15,3 +15,7 @@ An index is like a database in traditional database. It is the place to store re
     Id — Id of the document
 
 
+
+https://medium.com/naukri-engineering/elasticsearch-tutorial-for-beginners-using-python-b9cb48edcedc
+
+
