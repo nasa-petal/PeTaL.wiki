@@ -2,7 +2,7 @@
 * [Agile](https://github.com/nasa/PeTaL/wiki/Pre-Development-in-the-World-of-Agile)
 
 
-# Following is the status and vision for PeTaL Features
+### Following is the status of and vision for PeTaL Features
 * PeTaL UI Features
   * BIRD
     * Search
@@ -16,7 +16,11 @@
 
   * Directory
 
+* PeTaL Mining Features
+  * OptimizedCatalog.py
 
 
-  * BioMole
+* PeTaL Search Indexing Features
+
+* PeTaL API Features
 
