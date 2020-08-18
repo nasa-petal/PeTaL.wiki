@@ -1,14 +1,14 @@
 * [Home](https://github.com/nasa/PeTaL/wiki)
 * [Agile](https://github.com/nasa/PeTaL/wiki/Pre-Development-in-the-World-of-Agile)
 
+### What PeTaL actually is
 
-### PeTaL `status` and `vision`
-* PeTaL UI Features
+* **PeTaL UI Features**
   * BIRD
-    * Search
-    * Dropdowns
-    * Autocomplete
-    * Query
+    * _Search_
+    * _Dropdowns_
+    * _Autocomplete_
+    * _Query_
 
   * Vision
 
@@ -16,11 +16,15 @@
 
   * Directory
 
-* PeTaL Mining Features
-  * OptimizedCatalog.py
+* **PeTaL Data Mining Features**
+  * Catalogue of Life
+  * Journal of Experimental Biology
+  * Wikipedia
+  * Others
 
-
-* PeTaL Search Indexing Features
+* **PeTaL Search Indexing Features**
+  * Inverted Indexer
+  * Elastic Search Indexer
 
 * PeTaL API Features
 
