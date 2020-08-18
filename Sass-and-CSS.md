@@ -1,6 +1,6 @@
 _This wiki is written based on this [article](https://medium.com/@ricardozea/sass-for-beginners-the-friendliest-guide-about-how-to-install-use-sass-on-windows-22ff4a32c1f7)_
 
-**Only** the Sass (.scss) files should be used to edit PeTaL's styles.css stylesheet.
+### **Only** the Sass (.scss) files should be used to edit PeTaL's styles.css stylesheet!!
 
 Here is how you can install sass and use it to edit css
 
