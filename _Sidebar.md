@@ -18,15 +18,14 @@
 
   * [Sass and CSS](https://github.com/nasa/PeTaL/wiki/Sass-and-CSS)
 
-* **PeTaL Data Mining Features**
+* **PeTaL Data Features**
   * Catalogue of Life
   * Journal of Experimental Biology
   * Wikipedia
-  * Others
-
-* **PeTaL Search Indexing Features**
+  * [Bitflow](https://github.com/nasa/PeTaL/wiki/Bitflow)
   * Inverted Indexer
   * [Elastic Search](https://github.com/nasa/PeTaL/wiki/Elastic-Search)
+  * Others
 
 * PeTaL API Features
 
