@@ -1,7 +1,7 @@
 * [Home](https://github.com/nasa/PeTaL/wiki)
 * [Agile](https://github.com/nasa/PeTaL/wiki/Pre-Development-in-the-World-of-Agile)
 
-### What PeTaL actually is
+### What PeTaL Actually Is
 
 * **PeTaL UI Features**
   * BIRD
