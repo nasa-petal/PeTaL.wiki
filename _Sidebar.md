@@ -16,7 +16,7 @@
 
   * Directory
 
-  * CSS
+  * [Sass and CSS](https://github.com/nasa/PeTaL/wiki/Sass-and-CSS)
 
 * **PeTaL Data Mining Features**
   * Catalogue of Life
@@ -26,7 +26,7 @@
 
 * **PeTaL Search Indexing Features**
   * Inverted Indexer
-  * Elastic Search Indexer
+  * [Elastic Search](https://github.com/nasa/PeTaL/wiki/Elastic-Search)
 
 * PeTaL API Features
 
