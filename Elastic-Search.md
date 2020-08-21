@@ -1,6 +1,10 @@
-A simple, placeholder indexer was created for elastic search -> `ElasticSearchIndexer.py`. 
+All elastic search code can be found here https://github.com/nasa/PeTaL/tree/elastic_search
 
-It can be run by using this command in from inside the petal environment -> 
+**Note: The Elasticsearch server must be started first. Instructions on how to do that and more info about Elasticsearch are below the line.**
+
+### A simple, placeholder indexer was created for elastic search -> `ElasticSearchIndexer.py`. 
+
+It can be run by using this command from inside the petal environment -> 
 `./run config/es_search.json` 
 
 To see if articles were indexed into elastic search run this command -> 
@@ -14,8 +18,7 @@ curl -X GET "localhost:9200/_search?pretty" -H 'Content-Type: application/json' 
 '
 ```
 
-**Note: The Elasticsearch server must be started first. Instructions on how to do that and more info about Elasticsearch are below.**
-
+***
 
 ### Elasticsearch:
 
