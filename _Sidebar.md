@@ -27,5 +27,3 @@
   * [Elastic Search](https://github.com/nasa/PeTaL/wiki/Elastic-Search)
   * Others
 
-* PeTaL API Features
-
