@@ -5,9 +5,9 @@
 
 * **PeTaL UI Features**
   * [BIRD](https://github.com/nasa/PeTaL/wiki/BIRD)
-    * _Simple Search_
-    * _Dropdowns_
-    * _Autocomplete_
+    * [Simple Search](https://github.com/nasa/PeTaL/wiki/Simple-Search)
+    * [Dropdowns](https://github.com/nasa/PeTaL/wiki/Dropdowns)
+    * [Autocomplete](https://github.com/nasa/PeTaL/wiki/Autocomplete)
     * _Query_
 
   * Vision
