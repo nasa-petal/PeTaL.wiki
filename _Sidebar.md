@@ -18,3 +18,7 @@
 
   * [Sass and CSS](https://github.com/nasa/PeTaL/wiki/Sass-and-CSS)
 
+* **PeTaL Data Features**
+  * [Bitflow](https://github.com/nasa/PeTaL/wiki/Bitflow)
+  * [Elastic Search](https://github.com/nasa/PeTaL/wiki/Elastic-Search)
+  * Others include data-scrapers, image classification models, etc.
