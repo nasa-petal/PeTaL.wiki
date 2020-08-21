@@ -5,7 +5,7 @@
 
 * **PeTaL UI Features**
   * [BIRD](https://github.com/nasa/PeTaL/wiki/BIRD)
-    * _Search_
+    * _Simple Search_
     * _Dropdowns_
     * _Autocomplete_
     * _Query_
