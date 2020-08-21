@@ -4,7 +4,7 @@
 ### What PeTaL Actually Is
 
 * **PeTaL UI Features**
-  * BIRD
+  * [BIRD](https://github.com/nasa/PeTaL/wiki/BIRD)
     * _Search_
     * _Dropdowns_
     * _Autocomplete_
