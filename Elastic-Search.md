@@ -1,4 +1,4 @@
-All elastic search code can be found here https://github.com/nasa/PeTaL/tree/elastic_search
+All elastic search code can be found in the elastic_search branch. FYI it's not much. 😃 
 
 **Note: The Elasticsearch server must be started first. Instructions on how to do that and more info about Elasticsearch are below the line.**
 
