@@ -8,7 +8,7 @@
     * [Simple Search](https://github.com/nasa/PeTaL/wiki/Simple-Search)
     * [Dropdowns](https://github.com/nasa/PeTaL/wiki/Dropdowns)
     * [Autocomplete](https://github.com/nasa/PeTaL/wiki/Autocomplete)
-    * _Query_
+    * [Query](https://github.com/nasa/PeTaL/wiki/Query)
 
   * Vision
 
