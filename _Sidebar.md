@@ -10,9 +10,9 @@
     * [Autocomplete](https://github.com/nasa/PeTaL/wiki/Autocomplete)
     * [Query](https://github.com/nasa/PeTaL/wiki/Query)
 
-  * Vision
+  * [Vision](https://github.com/nasa/PeTaL/wiki/Vision)
 
-  * BioMole
+  * [BioMole](https://github.com/nasa/PeTaL/wiki/BioMole)
 
   * Directory
 
