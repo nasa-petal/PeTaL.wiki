@@ -1,4 +1,5 @@
 * [Home](https://github.com/nasa/PeTaL/wiki)
+* [Docker Setup] (https://github.com/nasa/PeTaL/wiki/Setting-up-PeTaL-with-Docker)
 * [Agile](https://github.com/nasa/PeTaL/wiki/Pre-Development-in-the-World-of-Agile)
 
 ### What PeTaL Actually Is
