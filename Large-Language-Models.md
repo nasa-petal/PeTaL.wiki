@@ -10,6 +10,7 @@ number of examples.
 using a rescaled attention mechanism. So we can scale the number of exemplars with linear complexity instead of quadratic complexity with respect to length. Experimental results on a diverse set of tasks show that our approach improves end-task performance and reduces evaluation variance over conventional
 in-context learning as the number of demonstration examples increases.
 * [Open AI examples](https://github.com/openai/openai-cookbook)
+* [Prompt engineering 101](https://humanloop.com/blog/prompt-engineering-101)
 * [How to write an effective GPT-3 prompt](https://zapier.com/blog/gpt-3-prompt/)
   * Test your prompt
     * Temperature → how creative the AI can be. Temp == 0 means same output for each run.
