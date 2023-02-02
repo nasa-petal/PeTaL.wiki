@@ -1,6 +1,5 @@
 # Prompt Engineering
-
-* [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)  
+  
 * [LangChain](https://langchain.readthedocs.io/en/latest/)  
 * [PromptSource](https://github.com/bigscience-workshop/promptsource)  
 * [LMOps](https://github.com/microsoft/LMOps/tree/main/structured_prompting/fairseq-version)
@@ -49,7 +48,8 @@ in-context learning as the number of demonstration examples increases.
   * Make GPT-3 easier to use with python code
   * Easily add one shot, two shot, or few shot examples to the prompt
   * Output always provided as a Python object
-
+* [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
+  * exhaustive list of resources, too much really. Need to sort out which ones are the most relevant to PeTaL.
 # Fine-tuning
 
 * [Open AI QA using Embeddings](https://github.com/openai/openai-cookbook/blob/main/examples/Question_answering_using_embeddings.ipynb)  
