@@ -50,7 +50,7 @@ in-context learning as the number of demonstration examples increases.
   * Easily add one shot, two shot, or few shot examples to the prompt
   * Output always provided as a Python object
 * [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
-  * exhaustive list of resources, too much really. Need to sort out which ones are the most relevant to PeTaL.
+  * exhaustive list of tools, tutorials, datasets, and research papers. Probably too much. Need to sort out which ones are the most relevant to PeTaL.
 # Fine-tuning
 
 * [Open AI QA using Embeddings](https://github.com/openai/openai-cookbook/blob/main/examples/Question_answering_using_embeddings.ipynb)  
