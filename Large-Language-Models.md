@@ -1,6 +1,6 @@
 # Prompt Engineering
 
-* [Metaprompt Generator] (https://metaprompt.vercel.app/?task=gpt_)
+* [Metaprompt Generator](https://metaprompt.vercel.app/?task=gpt_)
 * [LangChain](https://langchain.readthedocs.io/en/latest/)  
 * [PromptSource](https://github.com/bigscience-workshop/promptsource)  
 * [LMOps](https://github.com/microsoft/LMOps/tree/main/structured_prompting/fairseq-version)
