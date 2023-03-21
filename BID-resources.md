@@ -18,5 +18,8 @@
 * worldwidescience.org
 * science.gov
 
-BID resources list
-https://jacquelynnagel.com/bid-resources/
+# Other
+* BID resources list - https://jacquelynnagel.com/bid-resources/
+* https://biomimetics.site.hw.ac.uk/
+* https://toolbox.biomimicry.org/
+* https://www.rubenkruiper.com/
