@@ -1,4 +1,5 @@
 # Search
+* Google Scholar
 * Semantic Scholoar
 * AskNature
 * Core.ac.uk
