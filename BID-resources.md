@@ -7,6 +7,7 @@
 * [Dimensions.ai](https://app.dimensions.ai/discover/publication)
 * AskNature
 * www.lib.mimic.us
+* webofscience.com
 * Core.ac.uk
 * Lens.org
 * Perplexity.ai
