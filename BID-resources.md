@@ -15,6 +15,8 @@
 * elicit.org
 * metaphor.systems
 * consensus.app
+* worldwidescience.org
+* science.gov
 
 BID resources list
 https://jacquelynnagel.com/bid-resources/
