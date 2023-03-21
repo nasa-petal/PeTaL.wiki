@@ -13,6 +13,7 @@ in-context learning as the number of demonstration examples increases.
 * [Open AI examples](https://github.com/openai/openai-cookbook)
 * [Prompt engineering 101](https://humanloop.com/blog/prompt-engineering-101)
 * [8 insider tips](https://youtu.be/SirW7feTjh0)
+* [Magic phrases](https://ai.plainenglish.io/chatgpt-prompt-engineering-lets-think-step-by-step-and-other-magic-phrases-f5c6e143a82a)
 * [Guide by OpenAI Engineer - Lilian Weng](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)
 * [How to write an effective GPT-3 prompt](https://zapier.com/blog/gpt-3-prompt/)
   * Test your prompt
