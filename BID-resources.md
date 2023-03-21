@@ -3,6 +3,7 @@
 * Semantic Scholar
 * Scopus (through GRC Library)
 * openalex.org
+* PubMed (MeSH terms can be a useful category filter)
 * [Dimensions.ai](https://app.dimensions.ai/discover/publication)
 * AskNature
 * www.lib.mimic.us
