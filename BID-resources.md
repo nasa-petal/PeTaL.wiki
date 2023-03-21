@@ -7,6 +7,7 @@
 * Perplexity.ai
 * You.com
 * elicit.org
+* metaphor.systems
 
 BID resources list
 https://jacquelynnagel.com/bid-resources/
