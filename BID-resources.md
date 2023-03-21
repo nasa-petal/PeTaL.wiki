@@ -1,6 +1,6 @@
 # Search
 * Google Scholar
-* Semantic Scholoar
+* Semantic Scholar
 * AskNature
 * Core.ac.uk
 * Lens.org
