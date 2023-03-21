@@ -1,6 +1,7 @@
 # Search
 * Google Scholar
 * Semantic Scholar
+* Scopus (through GRC Library)
 * AskNature
 * www.lib.mimic.us
 * Core.ac.uk
