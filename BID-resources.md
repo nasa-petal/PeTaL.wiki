@@ -3,6 +3,7 @@
 * Semantic Scholar
 * Scopus (through GRC Library)
 * openalex.org
+* [Dimensions.ai](https://app.dimensions.ai/discover/publication)
 * AskNature
 * www.lib.mimic.us
 * Core.ac.uk
