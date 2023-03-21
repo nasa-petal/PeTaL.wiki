@@ -8,6 +8,7 @@
 * You.com
 * elicit.org
 * metaphor.systems
+* consensus.app
 
 BID resources list
 https://jacquelynnagel.com/bid-resources/
