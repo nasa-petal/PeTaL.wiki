@@ -2,6 +2,7 @@
 * Google Scholar
 * Semantic Scholar
 * AskNature
+* www.lib.mimic.us
 * Core.ac.uk
 * Lens.org
 * Perplexity.ai
