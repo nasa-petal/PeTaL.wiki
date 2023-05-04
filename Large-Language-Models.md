@@ -1,5 +1,6 @@
 # Prompt Engineering
 
+* [ChatGPT Prompt Engineering Short Course for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
 * [Metaprompt Generator](https://metaprompt.vercel.app/?task=gpt_)
 * [LangChain](https://langchain.readthedocs.io/en/latest/)  
 * [PromptSource](https://github.com/bigscience-workshop/promptsource)  
