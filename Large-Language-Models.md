@@ -57,6 +57,12 @@ in-context learning as the number of demonstration examples increases.
   * Output always provided as a Python object
 * [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
   * exhaustive list of tools, tutorials, datasets, and research papers. Probably too much. Need to sort out which ones are the most relevant to PeTaL.
+* [The effects of irrelevant or misleading prompts](https://arxiv.org/pdf/2109.01247.pdf)
+* ["Let's think step by step"](https://arxiv.org/abs/2205.11916)
+* [Self ask for multi-hop questions](https://arxiv.org/abs/2210.03350)
+* [Connecting LLMs with reasoning and external knowledge through MRKL](https://arxiv.org/abs/2205.00445)
+* [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)
+* [Synthetic Prompting: Generating Chain-of-Thought Demonstrations for Large Language Models](https://arxiv.org/pdf/2302.00618.pdf)
 # Fine-tuning
 
 * [Open AI QA using Embeddings](https://github.com/openai/openai-cookbook/blob/main/examples/Question_answering_using_embeddings.ipynb)  
@@ -71,6 +77,9 @@ in-context learning as the number of demonstration examples increases.
   * SQLite + Datasette + some custom SQL functions (with OpenAI API calls)
   * He refers to this cookbook as well:
     * https://github.com/openai/openai-cookbook/blob/main/examples/Question_answering_using_embeddings.ipynb
+* [Fine-tuning with ENNs to calculate the extent of the knowledge of an LLM](https://arxiv.org/pdf/2107.08924.pdf)
+* [A high-quality multimodal dataset for basic knowledge in the sciences](https://scienceqa.github.io/)
+* [LoRA, a computationally efficient method for full fine-tuning](https://arxiv.org/abs/2106.09685)
 
 # Other tools/research
 * [Cohere](https://txt.cohere.ai/introducing-sandbox-coheres-experimental-open-source-initiative/)
@@ -86,3 +95,6 @@ in-context learning as the number of demonstration examples increases.
   * They propose a new benchmark HELM to deal with this.
 * Take on LLMs from Andrew Ng
   * "Thus search, which can point us to pages from all corners of the web, can answer many questions that an LLM with fixed memory can't.That said, I see significant potential in another technology, retrieval augmented generation. Rather than relying on a fixed LLM to deliver the answer to a query, if we first find relevant documents (online or elsewhere) and then use an LLM to process the query and the documents into an answer, this could provide an alternative to current web search."
+* [Catalog of every LLM improvement technique](https://arxiv.org/pdf/2107.13586.pdf)
+* [ROUGE metric](https://aclanthology.org/W04-1013.pdf)
+* [Small multimodal chain-of-thought models can yield high accuracy](https://arxiv.org/pdf/2302.00923.pdf)
