@@ -97,4 +97,4 @@ in-context learning as the number of demonstration examples increases.
   * "Thus search, which can point us to pages from all corners of the web, can answer many questions that an LLM with fixed memory can't.That said, I see significant potential in another technology, retrieval augmented generation. Rather than relying on a fixed LLM to deliver the answer to a query, if we first find relevant documents (online or elsewhere) and then use an LLM to process the query and the documents into an answer, this could provide an alternative to current web search."
 * [Catalog of every LLM improvement technique](https://arxiv.org/pdf/2107.13586.pdf)
 * [ROUGE metric](https://aclanthology.org/W04-1013.pdf)
-* [Small multimodal chain-of-thought models can yield high accuracy](https://arxiv.org/pdf/2302.00923.pdf)
+* [Smaller multimodal chain-of-thought models can yield high accuracy](https://arxiv.org/pdf/2302.00923.pdf)
