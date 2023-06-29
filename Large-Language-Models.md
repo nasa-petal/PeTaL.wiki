@@ -1,5 +1,6 @@
 # Prompt Engineering
 
+* Good prompt engineering tips from the creator of ChatGPT in the [State of GPT youtube video](https://www.youtube.com/watch?v=bZQun8Y4L2A&t=1481s)
 * [ChatGPT Prompt Engineering Short Course for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
 * [Metaprompt Generator](https://metaprompt.vercel.app/?task=gpt_)
 * [LangChain](https://langchain.readthedocs.io/en/latest/)  
