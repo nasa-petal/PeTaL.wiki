@@ -24,3 +24,4 @@
 * https://toolbox.biomimicry.org/
 * https://www.rubenkruiper.com/
 * [Pattern alphabet](https://na2ure.com)
+![](https://www.na2ure.com/wp-content/uploads/sites/2/2022/04/patternABC-2022.png)
