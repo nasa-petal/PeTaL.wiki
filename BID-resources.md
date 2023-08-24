@@ -23,5 +23,7 @@
 * https://biomimetics.site.hw.ac.uk/
 * https://toolbox.biomimicry.org/
 * https://www.rubenkruiper.com/
+* https://synapse.bio/blog
+* https://www.adaptiveecosystems.ca/_files/ugd/2b6ea3_54014fa86143471dbf7a324a5dc39967.pdf
 * [Pattern alphabet](https://na2ure.com)
 ![](https://www.na2ure.com/wp-content/uploads/sites/2/2022/04/patternABC-2022.png)
