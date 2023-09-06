@@ -17,6 +17,7 @@
 * consensus.app
 * worldwidescience.org
 * science.gov
+* dev.elsevier.com
 
 # Other
 * BID resources list - https://jacquelynnagel.com/bid-resources/
