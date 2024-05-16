@@ -6,6 +6,16 @@
 * PubMed (MeSH terms can be a useful category filter)
 * [Dimensions.ai](https://app.dimensions.ai/discover/publication)
 * AskNature
+* [Catalogue of Life](https://www.catalogueoflife.org/)
+* [Encyclopedia of Life](https://eol.org/)
+* [Global Biodiversity Information Facility](https://www.gbif.org/)
+* [Animal Diversity Web](https://animaldiversity.org/)
+* [iNaturalist](https://www.inaturalist.org/)
+* [ASM Mammal Diversity Database](https://www.mammaldiversity.org/)
+* [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/)
+* [Barcode of Life Data System](http://boldsystems.org/index.php)
+* [NatureServe Explorer](https://explorer.natureserve.org/)
+* [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy)
 * [Bioinspire-Explore](https://bioinspire-explore.mnhn.fr/)
 * www.lib.mimic.us
 * webofscience.com
