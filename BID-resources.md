@@ -6,6 +6,7 @@
 * PubMed (MeSH terms can be a useful category filter)
 * [Dimensions.ai](https://app.dimensions.ai/discover/publication)
 * AskNature
+* [Bioinspire-Explore](https://bioinspire-explore.mnhn.fr/)
 * www.lib.mimic.us
 * webofscience.com
 * Core.ac.uk
