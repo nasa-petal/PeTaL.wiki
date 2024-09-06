@@ -31,6 +31,7 @@
 * dev.elsevier.com
 
 # Other
+* [BioM Innovation Database](https://bioinspired.sinet.ca/content/biom-innovation-database) (successful applications of biomimicry)
 * BID resources list - https://jacquelynnagel.com/bid-resources/
 * https://biomimetics.site.hw.ac.uk/
 * https://toolbox.biomimicry.org/
